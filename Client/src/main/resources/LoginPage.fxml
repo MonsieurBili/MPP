@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.LoginController"
+            prefHeight="400.0" prefWidth="600.0">
+    <VBox spacing="15" alignment="CENTER" maxWidth="280">
+
+        <VBox spacing="5">
+            <Label text="Username:" style="-fx-font-weight: bold;"/>
+            <TextField fx:id="textFieldUsername" promptText="Username" prefWidth="250"/>
+        </VBox>
+
+        <VBox spacing="5">
+            <Label text="Password:" style="-fx-font-weight: bold;"/>
+            <PasswordField fx:id="passwordFieldPassword" promptText="Password" prefWidth="250"/>
+        </VBox>
+
+        <Label fx:id="labelError" text="" style="-fx-text-fill: #ff0000; -fx-font-size: 12;"
+               visible="false" managed="true"/>
+
+        <HBox spacing="10" alignment="CENTER">
+            <Button fx:id="buttonLogin" text="Login" onAction="#handleLogin"
+                    style="-fx-background-color: #c1121f; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;"
+                    prefWidth="120" prefHeight="35"/>
+            <Button fx:id="buttonRegister" text="Register" onAction="#handleRegister"
+                    style="-fx-background-color: #780000; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;"
+                    prefWidth="120" prefHeight="35"/>
+        </HBox>
+
+    </VBox>
+</StackPane>

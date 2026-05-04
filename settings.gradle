@@ -1,0 +1,7 @@
+rootProject.name = 'ProiectMpp'
+include 'Server'
+include 'AppNetworking'
+include 'SharedModules'
+include 'Client'
+include 'ChatProtoBuff'
+include 'ChatProtoBuff:ProxyClientProto'

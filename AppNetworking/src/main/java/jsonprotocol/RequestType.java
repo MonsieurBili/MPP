@@ -1,0 +1,5 @@
+package jsonprotocol;
+
+public enum RequestType {
+    LOGIN,LOGOUT,REGISTER,GET_COMPETITIONS,GET_PARTICIPANTS,UNROLL,FIND_PART_NAME,ENROLL
+}

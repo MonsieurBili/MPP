@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.MainViewController"
+            prefHeight="400.0" prefWidth="600.0">
+    <VBox alignment="CENTER">
+        <TableView fx:id="tableViewCompetition" layoutX="85.0" layoutY="100.0" maxHeight="200" maxWidth="360">
+            <columns>
+                <TableColumn fx:id="tableId" prefWidth="90" text="Id"></TableColumn>
+                <TableColumn fx:id="tableLength" prefWidth="90" text="Length"></TableColumn>
+                <TableColumn fx:id="tableStyle" prefWidth="90" text="Style"></TableColumn>
+                <TableColumn fx:id="tableSize" prefWidth="90" text="Participants"></TableColumn>
+            </columns>
+        </TableView>
+    </VBox>
+</StackPane>
