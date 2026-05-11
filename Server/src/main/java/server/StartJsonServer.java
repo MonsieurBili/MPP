@@ -5,9 +5,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.example.IServices;
 import org.example.ServicesImpl;
-import repository.RepositoryCompetition;
-import repository.RepositoryParticipant;
-import repository.RepositoryUser;
+import repository.*;
 import service.ServiceAuth;
 import service.ServiceUser;
 import util.JDBCUtils;
@@ -38,9 +36,9 @@ public class StartJsonServer {
 
         int chatServerPort=defaultPort;
         JDBCUtils propRepo = new JDBCUtils(serverProps);
-        RepositoryUser userRepository=new RepositoryUser(propRepo);
+        RepositoryUserHibernate userRepository=new RepositoryUserHibernate();
         RepositoryCompetition  competitionRepository=new RepositoryCompetition(propRepo);
-        RepositoryParticipant  participantRepository=new RepositoryParticipant(propRepo);
+        IRepositoryParticipant  participantRepository=new RepositoryParticipantHibernate();
         IServices services = new ServicesImpl(userRepository,participantRepository,competitionRepository);
 
 

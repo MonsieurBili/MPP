@@ -1,9 +1,20 @@
 package domain;
 
+import jakarta.persistence.Column;
+import jakarta.persistence.Table;
+
+@jakarta.persistence.Entity
+@Table(name="Users")
 public class User extends Entity<Long>{
+
+    @Column(name ="username")
     private String username;
+    @Column(name="city")
     private String city;
+    @Column(name ="password")
     private String password;
+
+    public User(){}
 
     public User(String username, String password,String city) {
         this.username = username;

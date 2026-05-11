@@ -4640,3 +4640,187 @@ javafx.fxml.LoadException: Error resolving onAction='#handleCancel', either the 
 04 May 2026 20:31:39,813 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK","competitionDTOS":[{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":32,"name":"12414141","birthdate":"2026-04-13","competitionCount":1}],"participantCount":0}]}
 04 May 2026 20:31:39,815 INFO  jsonprotocol.AppServicesJsonProxy 216 findAllCompetitions - findAllCompetitions response received and succeded
 04 May 2026 20:32:07,214 ERROR jsonprotocol.AppServicesJsonProxy$ReaderThread 115 run - Reading error java.net.SocketException: Connection reset
+04 May 2026 22:22:41,680 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 22:22:41,682 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 22:22:41,683 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 22:22:41,683 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 22:22:44,229 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 22:22:44,566 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 22:22:44,569 INFO  controller.LoginController 71 handleLogin - Succesfull login for: test
+04 May 2026 22:22:44,569 INFO  controller.MainViewController 117 initModel - Fetching competitions from server...
+04 May 2026 22:22:44,569 INFO  jsonprotocol.AppServicesJsonProxy 204 findAllCompetitions - findAllCompetitions proxy called
+04 May 2026 22:22:45,599 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK","competitionDTOS":[{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":35,"name":"Paulcia","birthdate":"2026-01-05","competitionCount":1},{"id":36,"name":"Vasilica","birthdate":"2026-05-06","competitionCount":1}],"participantCount":0}]}
+04 May 2026 22:22:45,600 INFO  jsonprotocol.AppServicesJsonProxy 216 findAllCompetitions - findAllCompetitions response received and succeded
+04 May 2026 22:22:49,423 ERROR jsonprotocol.AppServicesJsonProxy$ReaderThread 115 run - Reading error java.net.SocketException: Connection reset
+04 May 2026 23:06:27,239 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:06:27,241 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:06:27,242 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:06:27,242 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:06:30,462 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:06:31,193 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"ERROR","errorMessage":"Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set \u0027jakarta.persistence.jdbc.url\u0027 for common cases or \u0027hibernate.dialect\u0027 when a custom Dialect implementation must be provided)"}
+04 May 2026 23:06:32,197 ERROR controller.LoginController 89 handleLogin - Login failed: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+04 May 2026 23:09:25,266 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:09:25,268 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:09:25,269 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:09:25,269 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:09:27,603 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:09:28,251 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"ERROR","errorMessage":"Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to resolve name [org.hibernate.community.dialect.SQLiteDialect] as strategy [org.hibernate.dialect.Dialect]"}
+04 May 2026 23:09:29,255 ERROR controller.LoginController 89 handleLogin - Login failed: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to resolve name [org.hibernate.community.dialect.SQLiteDialect] as strategy [org.hibernate.dialect.Dialect]
+04 May 2026 23:10:02,828 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:10:02,830 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:10:02,831 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:10:02,831 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:10:12,147 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:10:14,240 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:10:14,245 INFO  controller.LoginController 71 handleLogin - Succesfull login for: test
+04 May 2026 23:10:14,245 INFO  controller.MainViewController 117 initModel - Fetching competitions from server...
+04 May 2026 23:10:14,245 INFO  jsonprotocol.AppServicesJsonProxy 204 findAllCompetitions - findAllCompetitions proxy called
+04 May 2026 23:10:15,258 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK","competitionDTOS":[{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":35,"name":"Paulcia","birthdate":"2026-01-05","competitionCount":1},{"id":36,"name":"Vasilica","birthdate":"2026-05-06","competitionCount":1}],"participantCount":0}]}
+04 May 2026 23:10:15,260 INFO  jsonprotocol.AppServicesJsonProxy 216 findAllCompetitions - findAllCompetitions response received and succeded
+04 May 2026 23:11:39,290 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:11:39,292 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:11:39,293 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:11:39,293 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:11:40,360 INFO  controller.LoginController 97 handleRegister - Opening register view
+04 May 2026 23:11:46,738 INFO  jsonprotocol.AppServicesJsonProxy 190 register - register proxy called for user BillyHib
+04 May 2026 23:11:46,827 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:12:01,882 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:12:01,889 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"ERROR","errorMessage":"Cannot invoke \"java.util.Optional.get()\" because \"userR\" is null"}
+04 May 2026 23:12:02,892 ERROR controller.LoginController 89 handleLogin - Login failed: Cannot invoke "java.util.Optional.get()" because "userR" is null
+04 May 2026 23:12:06,039 INFO  controller.LoginController 97 handleRegister - Opening register view
+04 May 2026 23:12:12,817 INFO  jsonprotocol.AppServicesJsonProxy 190 register - register proxy called for user BillyHiber
+04 May 2026 23:12:12,828 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:12:17,179 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:12:17,183 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:12:17,183 INFO  controller.LoginController 71 handleLogin - Succesfull login for: BillyHiber
+04 May 2026 23:12:17,183 INFO  controller.MainViewController 117 initModel - Fetching competitions from server...
+04 May 2026 23:12:17,183 INFO  jsonprotocol.AppServicesJsonProxy 204 findAllCompetitions - findAllCompetitions proxy called
+04 May 2026 23:12:18,203 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK","competitionDTOS":[{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":35,"name":"Paulcia","birthdate":"2026-01-05","competitionCount":1},{"id":36,"name":"Vasilica","birthdate":"2026-05-06","competitionCount":1}],"participantCount":0}]}
+04 May 2026 23:12:18,205 INFO  jsonprotocol.AppServicesJsonProxy 216 findAllCompetitions - findAllCompetitions response received and succeded
+04 May 2026 23:13:07,761 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:13:07,763 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:13:07,763 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:13:07,764 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:13:18,409 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:13:20,242 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:13:20,245 INFO  controller.LoginController 71 handleLogin - Succesfull login for: BillyHiber
+04 May 2026 23:13:20,245 INFO  controller.MainViewController 117 initModel - Fetching competitions from server...
+04 May 2026 23:13:20,245 INFO  jsonprotocol.AppServicesJsonProxy 204 findAllCompetitions - findAllCompetitions proxy called
+04 May 2026 23:13:21,257 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK","competitionDTOS":[{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":35,"name":"Paulcia","birthdate":"2026-01-05","competitionCount":1},{"id":36,"name":"Vasilica","birthdate":"2026-05-06","competitionCount":1}],"participantCount":0}]}
+04 May 2026 23:13:21,259 INFO  jsonprotocol.AppServicesJsonProxy 216 findAllCompetitions - findAllCompetitions response received and succeded
+04 May 2026 23:14:55,173 ERROR jsonprotocol.AppServicesJsonProxy$ReaderThread 115 run - Reading error java.net.SocketException: Connection reset
+04 May 2026 23:30:12,954 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:30:12,957 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:30:12,957 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:30:12,957 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:30:15,635 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:30:17,392 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:30:17,394 INFO  controller.LoginController 71 handleLogin - Succesfull login for: test
+04 May 2026 23:30:17,394 INFO  controller.MainViewController 117 initModel - Fetching competitions from server...
+04 May 2026 23:30:17,394 INFO  jsonprotocol.AppServicesJsonProxy 204 findAllCompetitions - findAllCompetitions proxy called
+04 May 2026 23:30:18,419 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK","competitionDTOS":[{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":35,"name":"Paulcia","birthdate":"2026-01-05","competitionCount":1},{"id":36,"name":"Vasilica","birthdate":"2026-05-06","competitionCount":1}],"participantCount":0}]}
+04 May 2026 23:30:18,421 INFO  jsonprotocol.AppServicesJsonProxy 216 findAllCompetitions - findAllCompetitions response received and succeded
+04 May 2026 23:30:25,069 INFO  jsonprotocol.AppServicesJsonProxy 222 enroll - Enroll proxy called for participant: Paulciacacacaca at competition: 1
+04 May 2026 23:30:25,090 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"ERROR","errorMessage":"Could not resolve root entity \u0027Participant\u0027"}
+04 May 2026 23:30:25,090 ERROR jsonprotocol.AppServicesJsonProxy 231 enroll - Error from server during enrollment: Could not resolve root entity 'Participant'
+04 May 2026 23:30:31,857 ERROR jsonprotocol.AppServicesJsonProxy$ReaderThread 115 run - Reading error java.net.SocketException: Connection reset
+04 May 2026 23:33:11,279 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:33:11,281 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:33:11,282 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:33:11,282 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:33:14,031 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:33:15,719 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:33:15,722 INFO  controller.LoginController 71 handleLogin - Succesfull login for: test
+04 May 2026 23:33:15,723 INFO  controller.MainViewController 117 initModel - Fetching competitions from server...
+04 May 2026 23:33:15,723 INFO  jsonprotocol.AppServicesJsonProxy 204 findAllCompetitions - findAllCompetitions proxy called
+04 May 2026 23:33:16,735 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK","competitionDTOS":[{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":35,"name":"Paulcia","birthdate":"2026-01-05","competitionCount":1},{"id":36,"name":"Vasilica","birthdate":"2026-05-06","competitionCount":1}],"participantCount":0}]}
+04 May 2026 23:33:16,736 INFO  jsonprotocol.AppServicesJsonProxy 216 findAllCompetitions - findAllCompetitions response received and succeded
+04 May 2026 23:33:22,692 INFO  jsonprotocol.AppServicesJsonProxy 222 enroll - Enroll proxy called for participant: dadadada at competition: 1
+04 May 2026 23:33:22,799 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"ERROR","errorMessage":"Could not extract column [2] from JDBC ResultSet [Error parsing date] [n/a]"}
+04 May 2026 23:33:22,799 ERROR jsonprotocol.AppServicesJsonProxy 231 enroll - Error from server during enrollment: Could not extract column [2] from JDBC ResultSet [Error parsing date] [n/a]
+04 May 2026 23:34:02,895 ERROR jsonprotocol.AppServicesJsonProxy$ReaderThread 115 run - Reading error java.net.SocketException: Connection reset
+04 May 2026 23:38:06,387 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:38:06,389 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:38:06,389 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:38:06,390 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:38:08,900 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:38:10,616 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:38:10,619 INFO  controller.LoginController 71 handleLogin - Succesfull login for: test
+04 May 2026 23:38:10,619 INFO  controller.MainViewController 117 initModel - Fetching competitions from server...
+04 May 2026 23:38:10,619 INFO  jsonprotocol.AppServicesJsonProxy 204 findAllCompetitions - findAllCompetitions proxy called
+04 May 2026 23:38:11,638 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK","competitionDTOS":[{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":35,"name":"Paulcia","birthdate":"2026-01-05","competitionCount":1},{"id":36,"name":"Vasilica","birthdate":"2026-05-06","competitionCount":1}],"participantCount":0}]}
+04 May 2026 23:38:11,639 INFO  jsonprotocol.AppServicesJsonProxy 216 findAllCompetitions - findAllCompetitions response received and succeded
+04 May 2026 23:38:17,059 INFO  jsonprotocol.AppServicesJsonProxy 222 enroll - Enroll proxy called for participant: dadadad at competition: 1
+04 May 2026 23:38:17,125 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"ERROR","errorMessage":"Could not convert \u0027java.time.LocalDate\u0027 to \u0027java.lang.String\u0027 using \u0027org.hibernate.type.descriptor.java.LocalDateJavaType\u0027 to unwrap"}
+04 May 2026 23:38:17,125 ERROR jsonprotocol.AppServicesJsonProxy 231 enroll - Error from server during enrollment: Could not convert 'java.time.LocalDate' to 'java.lang.String' using 'org.hibernate.type.descriptor.java.LocalDateJavaType' to unwrap
+04 May 2026 23:41:05,351 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:41:05,352 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:41:05,353 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:41:05,353 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:41:07,803 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:41:25,126 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:41:25,128 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:41:25,129 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:41:25,129 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:41:28,037 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:41:31,189 ERROR jsonprotocol.AppServicesJsonProxy$ReaderThread 115 run - Reading error java.net.SocketException: Connection reset
+04 May 2026 23:41:40,135 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:41:40,138 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:41:40,138 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:41:40,139 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:41:42,431 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:41:44,418 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:41:44,421 INFO  controller.LoginController 71 handleLogin - Succesfull login for: test
+04 May 2026 23:41:44,421 INFO  controller.MainViewController 117 initModel - Fetching competitions from server...
+04 May 2026 23:41:44,421 INFO  jsonprotocol.AppServicesJsonProxy 204 findAllCompetitions - findAllCompetitions proxy called
+04 May 2026 23:41:45,444 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK","competitionDTOS":[{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":35,"name":"Paulcia","birthdate":"2026-01-05","competitionCount":1},{"id":36,"name":"Vasilica","birthdate":"2026-05-06","competitionCount":1}],"participantCount":0}]}
+04 May 2026 23:41:45,445 INFO  jsonprotocol.AppServicesJsonProxy 216 findAllCompetitions - findAllCompetitions response received and succeded
+04 May 2026 23:41:50,674 INFO  jsonprotocol.AppServicesJsonProxy 222 enroll - Enroll proxy called for participant: dadada at competition: 1
+04 May 2026 23:41:50,763 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"ERROR","errorMessage":"Could not convert \u0027java.time.LocalDate\u0027 to \u0027java.lang.String\u0027 using \u0027org.hibernate.type.descriptor.java.LocalDateJavaType\u0027 to unwrap"}
+04 May 2026 23:41:50,763 ERROR jsonprotocol.AppServicesJsonProxy 231 enroll - Error from server during enrollment: Could not convert 'java.time.LocalDate' to 'java.lang.String' using 'org.hibernate.type.descriptor.java.LocalDateJavaType' to unwrap
+04 May 2026 23:43:37,160 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:43:37,163 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:43:37,164 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:43:37,164 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:43:41,204 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:43:41,244 ERROR jsonprotocol.AppServicesJsonProxy 64 initializeConnection - java.net.ConnectException: Connection refused: connect
+04 May 2026 23:43:41,244 ERROR jsonprotocol.AppServicesJsonProxy 65 initializeConnection - [Ljava.lang.StackTraceElement;@6adf9fc8
+04 May 2026 23:43:41,253 ERROR controller.LoginController 89 handleLogin - Login failed: Error sending object java.lang.NullPointerException: Cannot invoke "java.io.PrintWriter.println(String)" because "this.output" is null
+04 May 2026 23:43:45,833 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:43:45,835 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:43:45,835 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:43:45,836 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:43:48,834 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:43:50,976 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:43:50,980 INFO  controller.LoginController 71 handleLogin - Succesfull login for: test
+04 May 2026 23:43:50,980 INFO  controller.MainViewController 117 initModel - Fetching competitions from server...
+04 May 2026 23:43:50,980 INFO  jsonprotocol.AppServicesJsonProxy 204 findAllCompetitions - findAllCompetitions proxy called
+04 May 2026 23:43:51,994 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK","competitionDTOS":[{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":35,"name":"Paulcia","birthdate":"2026-01-05","competitionCount":1},{"id":36,"name":"Vasilica","birthdate":"2026-05-06","competitionCount":1}],"participantCount":0}]}
+04 May 2026 23:43:51,996 INFO  jsonprotocol.AppServicesJsonProxy 216 findAllCompetitions - findAllCompetitions response received and succeded
+04 May 2026 23:44:00,897 INFO  jsonprotocol.AppServicesJsonProxy 222 enroll - Enroll proxy called for participant: dada at competition: 1
+04 May 2026 23:44:00,990 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"ERROR","errorMessage":"Could not extract column [2] from JDBC ResultSet [Error parsing date] [n/a]"}
+04 May 2026 23:44:00,991 ERROR jsonprotocol.AppServicesJsonProxy 231 enroll - Error from server during enrollment: Could not extract column [2] from JDBC ResultSet [Error parsing date] [n/a]
+04 May 2026 23:44:55,661 ERROR jsonprotocol.AppServicesJsonProxy$ReaderThread 115 run - Reading error java.net.SocketException: Connection reset
+04 May 2026 23:48:34,077 DEBUG Gui.StartJsonClientFX 27 start - Starting Client....
+04 May 2026 23:48:34,079 INFO  Gui.StartJsonClientFX 31 start - Client properties set {chat.server.port=55556, chat.server.host=localhost} 
+04 May 2026 23:48:34,080 INFO  Gui.StartJsonClientFX 47 start - Using server IP localhost
+04 May 2026 23:48:34,080 INFO  Gui.StartJsonClientFX 48 start - Using server port 55556
+04 May 2026 23:48:36,376 INFO  jsonprotocol.AppServicesJsonProxy 163 login - login proxy called
+04 May 2026 23:48:38,108 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:48:38,110 INFO  controller.LoginController 71 handleLogin - Succesfull login for: test
+04 May 2026 23:48:38,110 INFO  controller.MainViewController 117 initModel - Fetching competitions from server...
+04 May 2026 23:48:38,110 INFO  jsonprotocol.AppServicesJsonProxy 204 findAllCompetitions - findAllCompetitions proxy called
+04 May 2026 23:48:39,124 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK","competitionDTOS":[{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":35,"name":"Paulcia","birthdate":"2026-01-05","competitionCount":1},{"id":36,"name":"Vasilica","birthdate":"2026-05-06","competitionCount":1}],"participantCount":0}]}
+04 May 2026 23:48:39,126 INFO  jsonprotocol.AppServicesJsonProxy 216 findAllCompetitions - findAllCompetitions response received and succeded
+04 May 2026 23:48:44,127 INFO  jsonprotocol.AppServicesJsonProxy 222 enroll - Enroll proxy called for participant: dadada at competition: 1
+04 May 2026 23:48:44,218 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:48:44,218 INFO  jsonprotocol.AppServicesJsonProxy 234 enroll - Enrollment response received and succeeded for dadada
+04 May 2026 23:48:44,219 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"UPDATE","competition":{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":35,"name":"Paulcia","birthdate":"2026-01-05","competitionCount":1},{"id":36,"name":"Vasilica","birthdate":"2026-05-06","competitionCount":1},{"id":39,"name":"dadada","birthdate":"2026-05-12","competitionCount":1}],"participantCount":0}}
+04 May 2026 23:48:44,228 INFO  controller.ParticipantViewController 125 lambda$updateCompetitions$1 - Updating participants list for competition: 1
+04 May 2026 23:48:46,073 INFO  jsonprotocol.AppServicesJsonProxy 254 unroll - unroll proxy called
+04 May 2026 23:48:46,079 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"OK"}
+04 May 2026 23:48:46,079 DEBUG jsonprotocol.AppServicesJsonProxy$ReaderThread 98 run - response received {"type":"UPDATE","competition":{"id":1,"length":50,"style":"Butterfly","participants":[{"id":1,"name":"Billy","birthdate":"2020-03-05","competitionCount":1},{"id":23,"name":"Sonia","birthdate":"2026-04-06","competitionCount":1},{"id":35,"name":"Paulcia","birthdate":"2026-01-05","competitionCount":1},{"id":36,"name":"Vasilica","birthdate":"2026-05-06","competitionCount":1}],"participantCount":0}}
+04 May 2026 23:48:46,079 INFO  jsonprotocol.AppServicesJsonProxy 264 unroll - unroll response received and succeded
+04 May 2026 23:48:46,082 INFO  controller.ParticipantViewController 111 handleDeleteParticipant - Unrolled Participants for 1 39
+04 May 2026 23:48:46,085 INFO  controller.ParticipantViewController 125 lambda$updateCompetitions$1 - Updating participants list for competition: 1
+04 May 2026 23:48:48,979 ERROR jsonprotocol.AppServicesJsonProxy$ReaderThread 115 run - Reading error java.net.SocketException: Connection reset
