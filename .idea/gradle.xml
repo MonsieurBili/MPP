@@ -13,6 +13,7 @@
             <option value="$PROJECT_DIR$/ChatProtoBuff" />
             <option value="$PROJECT_DIR$/ChatProtoBuff/ProxyClientProto" />
             <option value="$PROJECT_DIR$/Client" />
+            <option value="$PROJECT_DIR$/RestServices" />
             <option value="$PROJECT_DIR$/Server" />
             <option value="$PROJECT_DIR$/SharedModules" />
           </set>

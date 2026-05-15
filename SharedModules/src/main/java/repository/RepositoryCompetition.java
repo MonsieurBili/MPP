@@ -4,6 +4,7 @@ import domain.Competition;
 import domain.Participant;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import org.springframework.stereotype.Repository;
 import util.JDBCUtils;
 import util.Style;
 
@@ -15,6 +16,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+@Repository
 public class RepositoryCompetition implements IRepositoryCompetition {
 
     private JDBCUtils dbUtils;
@@ -126,18 +128,105 @@ public class RepositoryCompetition implements IRepositoryCompetition {
 
 
     @Override
-    public Competition delete(Long aLong) {
-        return null;
+    public Competition save(Competition entity) {
+        logger.traceEntry("Saving competition {}", entity);
+
+        String sql = "INSERT INTO Competitions (length, style) VALUES (?, ?)";
+
+        try (Connection conn = dbUtils.getConnection();
+             PreparedStatement preStmt = conn.prepareStatement(sql)) {
+
+            preStmt.setInt(1, entity.getLength());
+            preStmt.setString(2, entity.getStyle().name());
+
+            int result = preStmt.executeUpdate();
+            logger.trace("Saved {} instances", result);
+
+            if (result > 0) {
+                try (PreparedStatement idStmt = conn.prepareStatement("SELECT last_insert_rowid()");
+                     ResultSet rs = idStmt.executeQuery()) {
+                    if (rs.next()) {
+                        entity.setId(rs.getLong(1)); // 1 este indexul primei coloane
+                    }
+                }
+            }
+        } catch (SQLException e) {
+            logger.error("Error saving competition: {}", e.getMessage());
+            System.err.println("Error DB: " + e.getMessage());
+            return null;
+        }
+
+        logger.traceExit(entity);
+        return entity;
     }
 
     @Override
     public Competition update(Competition entity) {
-        return null;
+        logger.traceEntry("Updating competition {}", entity);
+
+        String sql = "UPDATE Competitions SET length = ?, style = ? WHERE ID = ?";
+
+        try (Connection conn = dbUtils.getConnection();
+             PreparedStatement preStmt = conn.prepareStatement(sql)) {
+
+            preStmt.setInt(1, entity.getLength());
+            preStmt.setString(2, entity.getStyle().name());
+            preStmt.setLong(3, entity.getId());
+
+            int result = preStmt.executeUpdate();
+            logger.trace("Updated {} instances", result);
+
+
+            if (result == 0) {
+                logger.warn("Competition with id {} not found for update", entity.getId());
+                return null;
+            }
+
+        } catch (SQLException e) {
+            logger.error("Error updating competition: {}", e.getMessage());
+            System.err.println("Error DB: " + e.getMessage());
+            return null;
+        }
+
+        logger.traceExit(entity);
+        return entity;
     }
 
     @Override
-    public Competition save(Competition entity) {
-        return null;
+    public Competition delete(Long id) {
+        logger.traceEntry("Deleting competition with id {}", id);
+
+        Competition deletedCompetition = findOne(id);
+
+        if (deletedCompetition == null) {
+            logger.warn("Competition with id {} not found for deletion", id);
+            return null;
+        }
+
+        String deleteLinksSql = "DELETE FROM Comp_Part WHERE Competition_ID = ?";
+        String deleteCompSql = "DELETE FROM Competitions WHERE ID = ?";
+
+        try (Connection conn = dbUtils.getConnection()) {
+
+            try (PreparedStatement preStmtLinks = conn.prepareStatement(deleteLinksSql)) {
+                preStmtLinks.setLong(1, id);
+                preStmtLinks.executeUpdate();
+            }
+
+            try (PreparedStatement preStmtComp = conn.prepareStatement(deleteCompSql)) {
+                preStmtComp.setLong(1, id);
+                int result = preStmtComp.executeUpdate();
+                logger.trace("Deleted {} instances", result);
+            }
+
+        } catch (SQLException e) {
+            logger.error("Error deleting competition: {}", e.getMessage());
+            System.err.println("Error DB: " + e.getMessage());
+            return null;
+        }
+
+        logger.traceExit(deletedCompetition);
+        return deletedCompetition; // Returnăm obiectul pe care tocmai l-am șters
     }
 
     public void enroll(Long participantId, Long competitionId) {
@@ -173,5 +262,46 @@ public class RepositoryCompetition implements IRepositoryCompetition {
         } catch (SQLException e) {
             logger.error("Error during unroll operation", e);
         }
+    }
+
+    public List<Competition> findByLength(int length) {
+        logger.traceEntry("Finding competitions by length {}", length);
+        Connection conn = dbUtils.getConnection();
+        List<Competition> competitions = new ArrayList<>();
+
+        String sql = "SELECT * FROM Competitions WHERE length = ?";
+
+        try (PreparedStatement preStmt = conn.prepareStatement(sql)) {
+            preStmt.setInt(1, length);
+
+            try (ResultSet rs = preStmt.executeQuery()) {
+                while (rs.next()) {
+                    Competition competition = new Competition();
+                    competition.setId(rs.getLong("id"));
+                    competition.setLength(rs.getInt("length"));
+
+                    String styleStr = rs.getString("style");
+                    if (styleStr != null) {
+                        competition.setStyle(Style.valueOf(styleStr));
+                    }
+
+                    competition.setParticipantList(findAllParticipants(competition.getId()));
+
+                    competitions.add(competition);
+                }
+            }
+        } catch (SQLException e) {
+            logger.error("Error while finding competitions by length: {}", e.getMessage());
+            System.err.println("Error DB: " + e.getMessage());
+        } finally {
+            try {
+                if (conn != null) conn.close();
+            } catch (SQLException e) {
+                logger.error("Error closing connection: {}", e.getMessage());
+            }
+        }
+
+        logger.traceExit(competitions);
+        return competitions;
     }
 }

@@ -5,16 +5,19 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 import java.util.Properties;
 
+import jakarta.persistence.Column;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Component;
 
-
+@Component
 public class JDBCUtils {
     private Properties jdbcProps;
 
     private static final Logger logger= LogManager.getLogger();
 
-    public JDBCUtils(Properties props){
+    public JDBCUtils(@Qualifier("jdbcProps") Properties props){
         jdbcProps=props;
     }
 
@@ -23,7 +26,7 @@ public class JDBCUtils {
     private Connection getNewConnection(){
         logger.traceEntry();
 
-        String url=jdbcProps.getProperty("chat.jdbc.url");
+        String url=jdbcProps.getProperty("jdbc.url");
         String user=jdbcProps.getProperty("jdbc.user");
         String pass=jdbcProps.getProperty("jdbc.pass");
         logger.info("trying to connect to database ... {}",url);
